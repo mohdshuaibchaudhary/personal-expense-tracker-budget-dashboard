@@ -1,0 +1,10 @@
+category_id,category_name,transaction_count,gross_spend,refund_amount,net_spend
+1,Rent & Housing,4,48000.0,0.0,48000.0
+2,Groceries,13,19200.0,0.0,19200.0
+6,Shopping,9,17718.0,1800.0,15918.0
+3,Food & Dining,17,12620.0,570.0,12050.0
+5,Utilities & Bills,10,10074.0,0.0,10074.0
+4,Transport & Fuel,12,8150.0,0.0,8150.0
+7,Entertainment,10,7645.0,650.0,6995.0
+8,Healthcare,5,4930.0,0.0,4930.0
+99,Uncategorised,6,4040.0,0.0,4040.0

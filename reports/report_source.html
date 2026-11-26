@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Personal Expense Tracker and Budget Dashboard - Project Report</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; color: #1f2933; line-height: 1.45; font-size: 10.5pt; }
+  .cover { border: 2px solid #0f4c81; padding: 22px; border-radius: 8px; background: #f4f8fc; margin-bottom: 18px; }
+  h1 { color: #0f4c81; margin: 0 0 6px 0; font-size: 20pt; }
+  h2 { color: #0f4c81; border-bottom: 2px solid #d9e2ec; padding-bottom: 4px; margin-top: 20px; font-size: 13.5pt; page-break-after: avoid; }
+  h3 { color: #243b53; margin-top: 12px; font-size: 11pt; page-break-after: avoid; }
+  .meta { color: #486581; font-size: 9.5pt; margin: 4px 0; }
+  .kpi-grid { display: table; width: 100%; border-collapse: separate; border-spacing: 8px; margin: 10px 0; }
+  .kpi-card { display: table-cell; background: #ffffff; border: 1px solid #cbd2d9; border-top: 3px solid #0f4c81; border-radius: 6px; padding: 10px; text-align: center; width: 20%; }
+  .kpi-val { font-size: 13pt; font-weight: bold; color: #102a43; }
+  .kpi-lbl { font-size: 8pt; color: #627d98; text-transform: uppercase; }
+  .styled-table { width: 100%; border-collapse: collapse; margin: 10px 0 14px 0; font-size: 9pt; }
+  .styled-table th { background-color: #0f4c81; color: #ffffff; text-align: left; padding: 6px 8px; }
+  .styled-table td { border-bottom: 1px solid #d9e2ec; padding: 5px 8px; }
+  .styled-table tr:nth-child(even) { background-color: #f8fafc; }
+  .fig { text-align: center; margin: 12px 0; page-break-inside: avoid; }
+  .fig img { max-width: 92%; max-height: 290px; border: 1px solid #d9e2ec; border-radius: 4px; }
+  .caption { font-size: 8.5pt; color: #627d98; margin-top: 4px; }
+  .note { background: #fffbea; border-left: 4px solid #f0b429; padding: 8px 12px; margin: 10px 0; font-size: 9.5pt; }
+  .page-break { page-break-before: always; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <h1>Personal Expense Tracker and Budget Dashboard</h1>
+  <div class="meta"><strong>Domain:</strong> Banking and Finance &nbsp;|&nbsp; <strong>Program:</strong> HCL Data Analytics Project (B.Tech CSE 2nd Year)</div>
+  <div class="meta"><strong>Tech Stack:</strong> Python (pandas, matplotlib, pytest) &bull; Oracle SQL &amp; PL/SQL &bull; Power BI (DAX &amp; Star Schema)</div>
+  <div class="meta"><strong>GitHub Repository Name:</strong> personal-expense-tracker-budget-dashboard</div>
+</div>
+
+<div class="note">
+  <strong>Dataset Provenance Declaration:</strong> All transaction and budget records used in this project are <strong>100% synthetic</strong> (self-generated sample CSVs in <code>data/raw/</code>) created strictly for educational demonstration. No real customer or bank data is used.
+</div>
+
+<h2>1. Problem Statement &amp; Objectives</h2>
+<p>
+Personal banking transaction exports often contain mixed date formats, missing merchant names, uncategorised entries, duplicate lines, and refund credits mixed with expenses. This project implements a unified analytics pipeline that cleans and reconciles raw CSV exports in <strong>Python</strong>, models the data in an <strong>Oracle Star Schema</strong> with <strong>PL/SQL automated budget-breach flagging</strong>, and defines an interactive <strong>Power BI</strong> dashboard with slicers and category drill-down.
+</p>
+
+<div class="kpi-grid">
+  <div class="kpi-card"><div class="kpi-val">86 / 92</div><div class="kpi-lbl">Cleaned / Raw Rows</div></div>
+  <div class="kpi-card"><div class="kpi-val">Rs. 132,377</div><div class="kpi-lbl">Gross Spend</div></div>
+  <div class="kpi-card"><div class="kpi-val">Rs. 3,020</div><div class="kpi-lbl">Refunds (5 txns)</div></div>
+  <div class="kpi-card"><div class="kpi-val">Rs. 129,357</div><div class="kpi-lbl">Net Spend</div></div>
+  <div class="kpi-card"><div class="kpi-val">8</div><div class="kpi-lbl">Budget Breaches</div></div>
+</div>
+
+<h2>2. Architecture &amp; Star Schema Design</h2>
+<p>
+The analytical data model consists of fact table <code>FACT_EXPENSES</code> joined to <code>DIM_CATEGORY</code>, <code>DIM_DATE</code>, and <code>DIM_BUDGET</code>, plus audit table <code>BUDGET_BREACH_LOG</code> populated by the PL/SQL procedure <code>PRC_CHECK_MONTHLY_BUDGETS</code>.
+</p>
+<div class="fig">
+  <img src="file:///D:/HCL%2BNASSCOM/personal-expense-tracker-budget-dashboard/reports/figures/star_schema_diagram.png" alt="Star Schema Diagram">
+  <div class="caption">Figure 1: Star Schema &amp; PL/SQL Budget Breach Audit Architecture</div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>3. Data Quality, Cleaning &amp; Reconciliation Results</h2>
+<ul>
+  <li><strong>Duplicates Removed:</strong> 3 exact duplicates (<code>TXN0012</code>, <code>TXN0034</code>, <code>TXN0058</code>).</li>
+  <li><strong>Invalid Rows Quarantined:</strong> 3 rows (<code>TXN0045</code> invalid calendar date <code>2026-02-30</code>; <code>TXN0046</code> &amp; <code>TXN0067</code> missing amounts).</li>
+  <li><strong>Refunds Handled:</strong> 5 refunds standardized to negative amounts (<code>is_refund = 1</code>), properly reducing Net Spend.</li>
+  <li><strong>Uncategorised Expenses:</strong> 6 unlabelled/ambiguous transactions mapped to <code>Uncategorised</code> (ID <code>99</code>) and retained in totals.</li>
+  <li><strong>Month-End Boundary Dates:</strong> 9 transactions on <code>Jan 31</code>, <code>Feb 28</code>, <code>Mar 31</code>, and <code>Apr 30</code> parsed into exact calendar months.</li>
+  <li><strong>Reconciliation Status:</strong> Valid source Net Spend matches cleaned Net Spend across all 4 months with <code>0.00</code> variance (6/6 <code>pytest</code> checks passed).</li>
+</ul>
+
+<h3>Monthly Spending &amp; Budget Summary (Reconciled)</h3>
+<table class="dataframe styled-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>year_month</th>
+      <th>transaction_count</th>
+      <th>gross_spend</th>
+      <th>refund_amount</th>
+      <th>net_spend</th>
+      <th>uncategorised_spend</th>
+      <th>month_end_txns</th>
+      <th>total_monthly_budget</th>
+      <th>budget_variance</th>
+      <th>utilization_pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-01</td>
+      <td>23</td>
+      <td>33176.0</td>
+      <td>600.0</td>
+      <td>32576.0</td>
+      <td>970.0</td>
+      <td>3</td>
+      <td>37000</td>
+      <td>-4424.0</td>
+      <td>88.04</td>
+    </tr>
+    <tr>
+      <td>2026-02</td>
+      <td>21</td>
+      <td>31278.0</td>
+      <td>320.0</td>
+      <td>30958.0</td>
+      <td>780.0</td>
+      <td>2</td>
+      <td>37000</td>
+      <td>-6042.0</td>
+      <td>83.67</td>
+    </tr>
+    <tr>
+      <td>2026-03</td>
+      <td>20</td>
+      <td>33256.0</td>
+      <td>650.0</td>
+      <td>32606.0</td>
+      <td>1670.0</td>
+      <td>2</td>
+      <td>37000</td>
+      <td>-4394.0</td>
+      <td>88.12</td>
+    </tr>
+    <tr>
+      <td>2026-04</td>
+      <td>22</td>
+      <td>34667.0</td>
+      <td>1450.0</td>
+      <td>33217.0</td>
+      <td>620.0</td>
+      <td>2</td>
+      <td>37000</td>
+      <td>-3783.0</td>
+      <td>89.78</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Category Spend Breakdown (Jan–Apr 2026)</h3>
+<table class="dataframe styled-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>category_id</th>
+      <th>category_name</th>
+      <th>transaction_count</th>
+      <th>gross_spend</th>
+      <th>refund_amount</th>
+      <th>net_spend</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Rent &amp; Housing</td>
+      <td>4</td>
+      <td>48000.0</td>
+      <td>0.0</td>
+      <td>48000.0</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Groceries</td>
+      <td>13</td>
+      <td>19200.0</td>
+      <td>0.0</td>
+      <td>19200.0</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Shopping</td>
+      <td>9</td>
+      <td>17718.0</td>
+      <td>1800.0</td>
+      <td>15918.0</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Food &amp; Dining</td>
+      <td>17</td>
+      <td>12620.0</td>
+      <td>570.0</td>
+      <td>12050.0</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Utilities &amp; Bills</td>
+      <td>10</td>
+      <td>10074.0</td>
+      <td>0.0</td>
+      <td>10074.0</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Transport &amp; Fuel</td>
+      <td>12</td>
+      <td>8150.0</td>
+      <td>0.0</td>
+      <td>8150.0</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Entertainment</td>
+      <td>10</td>
+      <td>7645.0</td>
+      <td>650.0</td>
+      <td>6995.0</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Healthcare</td>
+      <td>5</td>
+      <td>4930.0</td>
+      <td>0.0</td>
+      <td>4930.0</td>
+    </tr>
+    <tr>
+      <td>99</td>
+      <td>Uncategorised</td>
+      <td>6</td>
+      <td>4040.0</td>
+      <td>0.0</td>
+      <td>4040.0</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="page-break"></div>
+
+<h2>4. Flagged Budget Breaches (PL/SQL &amp; Python Consistent Logic)</h2>
+<p>
+Monthly Net Spend per category is compared against <code>DIM_BUDGET.monthly_budget_limit</code>. Any category exceeding 100% utilization is flagged as <code>EXCEEDED</code> (<code>is_breached = 1</code>). Across 36 category-month combinations, <strong>8 breaches</strong> were flagged:
+</p>
+<table class="dataframe styled-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>year_month</th>
+      <th>category_name</th>
+      <th>monthly_budget_limit</th>
+      <th>gross_spend</th>
+      <th>refund_amount</th>
+      <th>net_spend</th>
+      <th>variance_amount</th>
+      <th>utilization_pct</th>
+      <th>breach_status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-01</td>
+      <td>Shopping</td>
+      <td>4500</td>
+      <td>6389.0</td>
+      <td>600.0</td>
+      <td>5789.0</td>
+      <td>1289.0</td>
+      <td>128.64</td>
+      <td>EXCEEDED</td>
+    </tr>
+    <tr>
+      <td>2026-02</td>
+      <td>Food &amp; Dining</td>
+      <td>4000</td>
+      <td>4780.0</td>
+      <td>320.0</td>
+      <td>4460.0</td>
+      <td>460.0</td>
+      <td>111.50</td>
+      <td>EXCEEDED</td>
+    </tr>
+    <tr>
+      <td>2026-03</td>
+      <td>Entertainment</td>
+      <td>2000</td>
+      <td>3248.0</td>
+      <td>650.0</td>
+      <td>2598.0</td>
+      <td>598.0</td>
+      <td>129.90</td>
+      <td>EXCEEDED</td>
+    </tr>
+    <tr>
+      <td>2026-03</td>
+      <td>Healthcare</td>
+      <td>2000</td>
+      <td>2350.0</td>
+      <td>0.0</td>
+      <td>2350.0</td>
+      <td>350.0</td>
+      <td>117.50</td>
+      <td>EXCEEDED</td>
+    </tr>
+    <tr>
+      <td>2026-03</td>
+      <td>Uncategorised</td>
+      <td>1500</td>
+      <td>1670.0</td>
+      <td>0.0</td>
+      <td>1670.0</td>
+      <td>170.0</td>
+      <td>111.33</td>
+      <td>EXCEEDED</td>
+    </tr>
+    <tr>
+      <td>2026-04</td>
+      <td>Transport &amp; Fuel</td>
+      <td>2500</td>
+      <td>2800.0</td>
+      <td>0.0</td>
+      <td>2800.0</td>
+      <td>300.0</td>
+      <td>112.00</td>
+      <td>EXCEEDED</td>
+    </tr>
+    <tr>
+      <td>2026-04</td>
+      <td>Utilities &amp; Bills</td>
+      <td>3000</td>
+      <td>3118.0</td>
+      <td>0.0</td>
+      <td>3118.0</td>
+      <td>118.0</td>
+      <td>103.93</td>
+      <td>EXCEEDED</td>
+    </tr>
+    <tr>
+      <td>2026-04</td>
+      <td>Shopping</td>
+      <td>4500</td>
+      <td>6440.0</td>
+      <td>1200.0</td>
+      <td>5240.0</td>
+      <td>740.0</td>
+      <td>116.44</td>
+      <td>EXCEEDED</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="fig">
+  <img src="file:///D:/HCL%2BNASSCOM/personal-expense-tracker-budget-dashboard/reports/figures/budget_breaches.png" alt="Budget Breaches">
+  <div class="caption">Figure 2: Flagged Budget Breaches (Actual Net Spend vs. Monthly Limit)</div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>5. Visual Analytics (Trend Line &amp; Category Distribution)</h2>
+<div class="fig">
+  <img src="file:///D:/HCL%2BNASSCOM/personal-expense-tracker-budget-dashboard/reports/figures/monthly_spending_trend.png" alt="Monthly Spending Trend">
+  <div class="caption">Figure 3: Monthly Net Spend vs. Monthly Budget Trend (2026-01 to 2026-04)</div>
+</div>
+
+<div class="fig">
+  <img src="file:///D:/HCL%2BNASSCOM/personal-expense-tracker-budget-dashboard/reports/figures/category_spend_pie.png" alt="Category Spend Pie">
+  <div class="caption">Figure 4: Net Spend Distribution by Category</div>
+</div>
+
+<h2>6. Environment &amp; Execution Status Disclosure</h2>
+<ul>
+  <li><strong>Python ETL, Reconciliation &amp; Pytest:</strong> Executed and verified (<code>6/6 tests passed</code>).</li>
+  <li><strong>Oracle SQL &amp; PL/SQL Scripts:</strong> Complete DDL, seed INSERTs, views, and PL/SQL procedure created; local execution pending (Oracle DB not installed locally — ready for Oracle Live SQL or XE).</li>
+  <li><strong>Power BI Dashboard:</strong> Star schema model, 13 DAX measures, and build guide created; genuine <code>.pbix</code> file pending (Power BI Desktop not installed locally).</li>
+</ul>
+
+</body>
+</html>

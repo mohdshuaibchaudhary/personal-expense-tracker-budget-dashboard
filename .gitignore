@@ -1,0 +1,28 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets and local configuration
+.env
+*.pem
+*.key
+wallet/
+tnsnames.ora
+
+# Large/temporary build outputs (submission ZIP is kept outside repo or ignored if local)
+*.log
+*.tmp
+~$*

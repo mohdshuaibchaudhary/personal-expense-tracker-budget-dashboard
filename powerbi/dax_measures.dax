@@ -1,0 +1,87 @@
+// ============================================================================
+// DAX Measures for Personal Expense Tracker and Budget Dashboard
+// Tables loaded from data/processed/:
+//   - fact_expenses_clean
+//   - dim_category
+//   - dim_date
+//   - dim_budget
+// ============================================================================
+
+// 1. Core Spend Measures (Consistent with Python & Oracle SQL)
+Net Spend = 
+SUM(fact_expenses_clean[amount])
+
+Gross Spend = 
+CALCULATE(
+    SUM(fact_expenses_clean[amount]),
+    fact_expenses_clean[is_refund] = 0
+)
+
+Total Refunds = 
+CALCULATE(
+    ABS(SUM(fact_expenses_clean[amount])),
+    fact_expenses_clean[is_refund] = 1
+)
+
+Transaction Count = 
+COUNTROWS(fact_expenses_clean)
+
+Uncategorised Spend = 
+CALCULATE(
+    [Net Spend],
+    fact_expenses_clean[is_uncategorised] = 1
+)
+
+Uncategorised Txn Count = 
+CALCULATE(
+    COUNTROWS(fact_expenses_clean),
+    fact_expenses_clean[is_uncategorised] = 1
+)
+
+Month-End Spend = 
+CALCULATE(
+    [Net Spend],
+    fact_expenses_clean[is_month_end_txn] = 1
+)
+
+// 2. Budget & Variance Measures
+// Uses TREATAS on year_month so dim_date slicers filter dim_budget cleanly
+// without creating ambiguous many-to-many relationships.
+Monthly Budget = 
+CALCULATE(
+    SUM(dim_budget[monthly_budget_limit]),
+    TREATAS(VALUES(dim_date[year_month]), dim_budget[year_month])
+)
+
+Budget Variance = 
+[Net Spend] - [Monthly Budget]
+
+Budget Utilization % = 
+DIVIDE([Net Spend], [Monthly Budget], 0)
+
+Budget Breach Status = 
+VAR _net = [Net Spend]
+VAR _budget = [Monthly Budget]
+VAR _util = DIVIDE(_net, _budget, 0)
+RETURN
+IF(
+    ISBLANK(_budget),
+    BLANK(),
+    IF(
+        _net > _budget,
+        "EXCEEDED",
+        IF(_util >= 0.85, "WARNING", "WITHIN_BUDGET")
+    )
+)
+
+Is Budget Breached = 
+IF([Budget Breach Status] = "EXCEEDED", 1, 0)
+
+Budget Breach Count = 
+SUMX(
+    CROSSJOIN(
+        VALUES(dim_date[year_month]),
+        VALUES(dim_category[category_name])
+    ),
+    IF([Net Spend] > [Monthly Budget] && NOT(ISBLANK([Monthly Budget])), 1, 0)
+)

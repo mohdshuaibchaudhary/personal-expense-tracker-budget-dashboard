@@ -1,0 +1,87 @@
+txn_id,date_key,txn_date,year_month,category_id,category_name,merchant,description,payment_mode,txn_type,amount,is_refund,is_uncategorised,is_month_end_txn,source_file
+TXN0001,20260102,2026-01-02,2026-01,1,Rent & Housing,Metro Residency PG,January monthly room rent,NetBanking,EXPENSE,12000.0,0,0,0,expenses_raw.csv
+TXN0002,20260103,2026-01-03,2026-01,2,Groceries,BigBasket,Weekly fruits and staples,UPI,EXPENSE,1450.0,0,0,0,expenses_raw.csv
+TXN0003,20260105,2026-01-05,2026-01,3,Food & Dining,Swiggy,Lunch order biryani,UPI,EXPENSE,380.0,0,0,0,expenses_raw.csv
+TXN0004,20260106,2026-01-06,2026-01,4,Transport & Fuel,IndianOil Pump,Petrol refill two wheeler,UPI,EXPENSE,650.0,0,0,0,expenses_raw.csv
+TXN0005,20260108,2026-01-08,2026-01,5,Utilities & Bills,BESCOM,Electricity bill Jan,NetBanking,EXPENSE,1120.0,0,0,0,expenses_raw.csv
+TXN0006,20260110,2026-01-10,2026-01,5,Utilities & Bills,Airtel Prepaid,Mobile recharge 84 days,UPI,EXPENSE,799.0,0,0,0,expenses_raw.csv
+TXN0007,20260111,2026-01-11,2026-01,2,Groceries,DMart,Monthly household groceries,Debit Card,EXPENSE,2180.0,0,0,0,expenses_raw.csv
+TXN0008,20260113,2026-01-13,2026-01,3,Food & Dining,Zomato,Dinner with friends,Credit Card,EXPENSE,1150.0,0,0,0,expenses_raw.csv
+TXN0009,20260115,2026-01-15,2026-01,6,Shopping,Amazon India,Bluetooth headphones and USB cable,Credit Card,EXPENSE,3499.0,0,0,0,expenses_raw.csv
+TXN0010,20260117,2026-01-17,2026-01,4,Transport & Fuel,Uber India,Cab to railway station,UPI,EXPENSE,420.0,0,0,0,expenses_raw.csv
+TXN0011,20260118,2026-01-18,2026-01,8,Healthcare,Apollo Pharmacy,Vitamin tablets and thermometer,Debit Card,EXPENSE,640.0,0,0,0,expenses_raw.csv
+TXN0012,20260120,2026-01-20,2026-01,7,Entertainment,BookMyShow,Weekend movie tickets,UPI,EXPENSE,720.0,0,0,0,expenses_raw.csv
+TXN0013,20260121,2026-01-21,2026-01,6,Shopping,Amazon India,Refund for damaged USB cable,Credit Card,REFUND,-600.0,1,0,0,expenses_raw.csv
+TXN0014,20260122,2026-01-22,2026-01,6,Shopping,Myntra,Winter hoodie and shoes,Credit Card,EXPENSE,2890.0,0,0,0,expenses_raw.csv
+TXN0015,20260124,2026-01-24,2026-01,2,Groceries,Blinkit,Milk bread and snacks,UPI,EXPENSE,690.0,0,0,0,expenses_raw.csv
+TXN0016,20260125,2026-01-25,2026-01,99,Uncategorised,Local Cash Vendor,Sundry local stall purchase,Cash,EXPENSE,450.0,0,1,0,expenses_raw.csv
+TXN0017,20260127,2026-01-27,2026-01,3,Food & Dining,Chai Point,Evening snacks and tea,UPI,EXPENSE,240.0,0,0,0,expenses_raw.csv
+TXN0018,20260128,2026-01-28,2026-01,7,Entertainment,Netflix India,Monthly OTT subscription,Credit Card,EXPENSE,649.0,0,0,0,expenses_raw.csv
+TXN0019,20260129,2026-01-29,2026-01,4,Transport & Fuel,Metro Rail Card,Metro smart card top-up,UPI,EXPENSE,500.0,0,0,0,expenses_raw.csv
+TXN0020,20260130,2026-01-30,2026-01,99,Uncategorised,XYZ Corner Shop,Miscellaneous cash payment,Cash,EXPENSE,520.0,0,1,0,expenses_raw.csv
+TXN0021,20260131,2026-01-31,2026-01,2,Groceries,Zepto,Month-end grocery restock,UPI,EXPENSE,820.0,0,0,1,expenses_raw.csv
+TXN0022,20260131,2026-01-31,2026-01,3,Food & Dining,Swiggy,Late night dinner order on Jan 31,UPI,EXPENSE,510.0,0,0,1,expenses_raw.csv
+TXN0023,20260131,2026-01-31,2026-01,5,Utilities & Bills,ACT Fibernet,Broadband internet bill,NetBanking,EXPENSE,899.0,0,0,1,expenses_raw.csv
+TXN0024,20260201,2026-02-01,2026-02,1,Rent & Housing,Metro Residency PG,February monthly room rent,NetBanking,EXPENSE,12000.0,0,0,0,expenses_raw.csv
+TXN0025,20260202,2026-02-02,2026-02,2,Groceries,BigBasket,Fresh vegetables and rice,UPI,EXPENSE,1620.0,0,0,0,expenses_raw.csv
+TXN0026,20260204,2026-02-04,2026-02,3,Food & Dining,Swiggy,Team lunch pizza,Credit Card,EXPENSE,1480.0,0,0,0,expenses_raw.csv
+TXN0027,20260205,2026-02-05,2026-02,3,Food & Dining,Swiggy,Partial order cancellation refund,Credit Card,REFUND,-320.0,1,0,0,expenses_raw.csv
+TXN0028,20260207,2026-02-07,2026-02,4,Transport & Fuel,IndianOil Pump,Petrol refill,UPI,EXPENSE,700.0,0,0,0,expenses_raw.csv
+TXN0029,20260209,2026-02-09,2026-02,5,Utilities & Bills,BESCOM,Electricity bill Feb,NetBanking,EXPENSE,1050.0,0,0,0,expenses_raw.csv
+TXN0030,20260211,2026-02-11,2026-02,3,Food & Dining,Zomato,Weekend dinner buffet,UPI,EXPENSE,1650.0,0,0,0,expenses_raw.csv
+TXN0031,20260212,2026-02-12,2026-02,6,Shopping,Flipkart,College backpack and mouse,Debit Card,EXPENSE,2450.0,0,0,0,expenses_raw.csv
+TXN0032,20260214,2026-02-14,2026-02,3,Food & Dining,Cafe Coffee Day,Coffee and sandwiches,UPI,EXPENSE,890.0,0,0,0,expenses_raw.csv
+TXN0033,20260216,2026-02-16,2026-02,8,Healthcare,MedPlus,Cold medicine and mask pack,UPI,EXPENSE,480.0,0,0,0,expenses_raw.csv
+TXN0034,20260218,2026-02-18,2026-02,2,Groceries,DMart,Mid-month groceries,Debit Card,EXPENSE,1950.0,0,0,0,expenses_raw.csv
+TXN0035,20260219,2026-02-19,2026-02,4,Transport & Fuel,Rapido,Bike taxi commute,UPI,EXPENSE,310.0,0,0,0,expenses_raw.csv
+TXN0036,20260220,2026-02-20,2026-02,99,Uncategorised,Unknown Merchant,Unlabelled wallet transfer,UPI,EXPENSE,780.0,0,1,0,expenses_raw.csv
+TXN0037,20260221,2026-02-21,2026-02,7,Entertainment,Netflix India,Monthly OTT subscription,Credit Card,EXPENSE,649.0,0,0,0,expenses_raw.csv
+TXN0038,20260223,2026-02-23,2026-02,5,Utilities & Bills,ACT Fibernet,Broadband internet bill,NetBanking,EXPENSE,899.0,0,0,0,expenses_raw.csv
+TXN0039,20260224,2026-02-24,2026-02,3,Food & Dining,KFC India,Dinner combo meal,UPI,EXPENSE,760.0,0,0,0,expenses_raw.csv
+TXN0040,20260225,2026-02-25,2026-02,6,Shopping,Amazon India,Notebook set and pens,UPI,EXPENSE,640.0,0,0,0,expenses_raw.csv
+TXN0041,20260226,2026-02-26,2026-02,7,Entertainment,BookMyShow,IMAX movie tickets,Credit Card,EXPENSE,950.0,0,0,0,expenses_raw.csv
+TXN0042,20260227,2026-02-27,2026-02,2,Groceries,Corner Kirana,Snacks and oil,Cash,EXPENSE,540.0,0,0,0,expenses_raw.csv
+TXN0043,20260228,2026-02-28,2026-02,4,Transport & Fuel,Uber India,Late night cab on Feb 28 boundary,UPI,EXPENSE,580.0,0,0,1,expenses_raw.csv
+TXN0044,20260228,2026-02-28,2026-02,8,Healthcare,Apollo Pharmacy,Monthly dental checkup fee,Debit Card,EXPENSE,900.0,0,0,1,expenses_raw.csv
+TXN0047,20260301,2026-03-01,2026-03,1,Rent & Housing,Metro Residency PG,March monthly room rent,NetBanking,EXPENSE,12000.0,0,0,0,expenses_raw.csv
+TXN0048,20260302,2026-03-02,2026-03,2,Groceries,BigBasket,March groceries stock-up,UPI,EXPENSE,2100.0,0,0,0,expenses_raw.csv
+TXN0049,20260304,2026-03-04,2026-03,3,Food & Dining,Swiggy,Breakfast dosa and coffee,UPI,EXPENSE,290.0,0,0,0,expenses_raw.csv
+TXN0050,20260306,2026-03-06,2026-03,4,Transport & Fuel,IndianOil Pump,Petrol refill,UPI,EXPENSE,750.0,0,0,0,expenses_raw.csv
+TXN0051,20260308,2026-03-08,2026-03,5,Utilities & Bills,BESCOM,Electricity bill March,NetBanking,EXPENSE,1290.0,0,0,0,expenses_raw.csv
+TXN0052,20260310,2026-03-10,2026-03,8,Healthcare,Apollo Hospital,Blood test and consultation,Debit Card,EXPENSE,2350.0,0,0,0,expenses_raw.csv
+TXN0053,20260312,2026-03-12,2026-03,7,Entertainment,BookMyShow,Concert tickets with friends,Credit Card,EXPENSE,2100.0,0,0,0,expenses_raw.csv
+TXN0054,20260314,2026-03-14,2026-03,7,Entertainment,BookMyShow,Cancelled 1 concert ticket refund,Credit Card,REFUND,-650.0,1,0,0,expenses_raw.csv
+TXN0055,20260315,2026-03-15,2026-03,2,Groceries,DMart,Household supplies and grains,Debit Card,EXPENSE,1880.0,0,0,0,expenses_raw.csv
+TXN0056,20260317,2026-03-17,2026-03,3,Food & Dining,Zomato,Birthday treat dinner,Credit Card,EXPENSE,1950.0,0,0,0,expenses_raw.csv
+TXN0057,20260319,2026-03-19,2026-03,7,Entertainment,Netflix India,Monthly OTT subscription,Credit Card,EXPENSE,649.0,0,0,0,expenses_raw.csv
+TXN0058,20260320,2026-03-20,2026-03,6,Shopping,Flipkart,Wireless keyboard,Credit Card,EXPENSE,1799.0,0,0,0,expenses_raw.csv
+TXN0059,20260322,2026-03-22,2026-03,5,Utilities & Bills,ACT Fibernet,Broadband internet bill,NetBanking,EXPENSE,899.0,0,0,0,expenses_raw.csv
+TXN0060,20260324,2026-03-24,2026-03,4,Transport & Fuel,Metro Rail Card,Metro recharge,UPI,EXPENSE,600.0,0,0,0,expenses_raw.csv
+TXN0061,20260325,2026-03-25,2026-03,99,Uncategorised,Local Hardware,Misc uncategorised repair item,Cash,EXPENSE,950.0,0,1,0,expenses_raw.csv
+TXN0062,20260326,2026-03-26,2026-03,99,Uncategorised,Unknown Merchant,Cash spend no category,Cash,EXPENSE,720.0,0,1,0,expenses_raw.csv
+TXN0063,20260328,2026-03-28,2026-03,3,Food & Dining,Dominos,Evening pizza order,UPI,EXPENSE,680.0,0,0,0,expenses_raw.csv
+TXN0064,20260329,2026-03-29,2026-03,7,Entertainment,Spotify India,Annual music pass,UPI,EXPENSE,499.0,0,0,0,expenses_raw.csv
+TXN0065,20260331,2026-03-31,2026-03,2,Groceries,Zepto,Month-end grocery delivery March 31,UPI,EXPENSE,910.0,0,0,1,expenses_raw.csv
+TXN0066,20260331,2026-03-31,2026-03,4,Transport & Fuel,Uber India,Airport drop cab March 31,Credit Card,EXPENSE,840.0,0,0,1,expenses_raw.csv
+TXN0068,20260401,2026-04-01,2026-04,1,Rent & Housing,Metro Residency PG,April monthly room rent,NetBanking,EXPENSE,12000.0,0,0,0,expenses_raw.csv
+TXN0069,20260402,2026-04-02,2026-04,2,Groceries,BigBasket,April groceries,UPI,EXPENSE,1980.0,0,0,0,expenses_raw.csv
+TXN0070,20260404,2026-04-04,2026-04,3,Food & Dining,Swiggy,Lunch meal bowl,UPI,EXPENSE,410.0,0,0,0,expenses_raw.csv
+TXN0071,20260405,2026-04-05,2026-04,4,Transport & Fuel,IndianOil Pump,Petrol refill,UPI,EXPENSE,800.0,0,0,0,expenses_raw.csv
+TXN0072,20260407,2026-04-07,2026-04,5,Utilities & Bills,BESCOM,Electricity bill April,NetBanking,EXPENSE,1420.0,0,0,0,expenses_raw.csv
+TXN0073,20260409,2026-04-09,2026-04,6,Shopping,Myntra,Summer shirts and sneakers,Credit Card,EXPENSE,4150.0,0,0,0,expenses_raw.csv
+TXN0074,20260411,2026-04-11,2026-04,6,Shopping,Amazon India,Desk lamp and power bank,Credit Card,EXPENSE,2290.0,0,0,0,expenses_raw.csv
+TXN0075,20260413,2026-04-13,2026-04,6,Shopping,Myntra,Refund for returned sneaker size,Credit Card,REFUND,-1200.0,1,0,0,expenses_raw.csv
+TXN0076,20260415,2026-04-15,2026-04,4,Transport & Fuel,Uber India,Outstation cab split share,UPI,EXPENSE,1350.0,0,0,0,expenses_raw.csv
+TXN0077,20260417,2026-04-17,2026-04,3,Food & Dining,Zomato,Dinner with college team,UPI,EXPENSE,1380.0,0,0,0,expenses_raw.csv
+TXN0078,20260419,2026-04-19,2026-04,2,Groceries,DMart,Monthly groceries and snacks,Debit Card,EXPENSE,2340.0,0,0,0,expenses_raw.csv
+TXN0079,20260420,2026-04-20,2026-04,8,Healthcare,Apollo Pharmacy,Eye drops and first aid,UPI,EXPENSE,560.0,0,0,0,expenses_raw.csv
+TXN0080,20260422,2026-04-22,2026-04,5,Utilities & Bills,ACT Fibernet,Broadband internet bill,NetBanking,EXPENSE,899.0,0,0,0,expenses_raw.csv
+TXN0081,20260423,2026-04-23,2026-04,7,Entertainment,Netflix India,Monthly OTT subscription,Credit Card,EXPENSE,649.0,0,0,0,expenses_raw.csv
+TXN0082,20260424,2026-04-24,2026-04,4,Transport & Fuel,Metro Rail Card,Metro top-up,UPI,EXPENSE,650.0,0,0,0,expenses_raw.csv
+TXN0083,20260425,2026-04-25,2026-04,99,Uncategorised,Unknown Merchant,Unlabelled UPI transfer,UPI,EXPENSE,620.0,0,1,0,expenses_raw.csv
+TXN0089,20260426,2026-04-26,2026-04,3,Food & Dining,Zomato,Order delay cashback refund,UPI,REFUND,-250.0,1,0,0,expenses_raw.csv
+TXN0084,20260427,2026-04-27,2026-04,3,Food & Dining,Chai Point,Snacks and coffee,UPI,EXPENSE,360.0,0,0,0,expenses_raw.csv
+TXN0085,20260428,2026-04-28,2026-04,7,Entertainment,BookMyShow,Weekend movie tickets,UPI,EXPENSE,780.0,0,0,0,expenses_raw.csv
+TXN0086,20260429,2026-04-29,2026-04,2,Groceries,Blinkit,Fresh milk and fruits,UPI,EXPENSE,740.0,0,0,0,expenses_raw.csv
+TXN0087,20260430,2026-04-30,2026-04,3,Food & Dining,Swiggy,Month-end midnight snack April 30,UPI,EXPENSE,490.0,0,0,1,expenses_raw.csv
+TXN0088,20260430,2026-04-30,2026-04,5,Utilities & Bills,Airtel Prepaid,Mobile recharge April 30 boundary,UPI,EXPENSE,799.0,0,0,1,expenses_raw.csv

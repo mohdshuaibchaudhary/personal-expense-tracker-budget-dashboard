@@ -1,0 +1,14 @@
+{
+  "total_raw_rows": 92,
+  "duplicates_removed": 3,
+  "quarantined_rows": 3,
+  "valid_cleaned_rows": 86,
+  "refund_count": 5,
+  "uncategorised_count": 6,
+  "month_end_txn_count": 9,
+  "total_gross_spend": 132377.0,
+  "total_refunds": 3020.0,
+  "total_net_spend": 129357.0,
+  "budget_breach_count": 8,
+  "reconciled_all_months": true
+}

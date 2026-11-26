@@ -1,0 +1,10 @@
+category_id,category_name,category_type,description
+1,Rent & Housing,Fixed,Monthly PG/apartment rent and housing charges
+2,Groceries,Essential,"Supermarket, kirana, fruits, vegetables, and daily essentials"
+3,Food & Dining,Discretionary,"Restaurants, food delivery, cafes, and snacks"
+4,Transport & Fuel,Essential,"Fuel, metro card, cabs, and local commute"
+5,Utilities & Bills,Fixed,"Electricity, broadband internet, and mobile recharge"
+6,Shopping,Discretionary,"Electronics, apparel, stationery, and online retail"
+7,Entertainment,Discretionary,"Movies, concerts, and OTT/music subscriptions"
+8,Healthcare,Essential,"Pharmacy, doctor consultations, and diagnostics"
+99,Uncategorised,Review Needed,Unlabelled or ambiguous expenses needing manual review

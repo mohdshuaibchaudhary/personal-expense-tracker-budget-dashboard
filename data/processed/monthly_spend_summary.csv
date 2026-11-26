@@ -1,0 +1,5 @@
+year_month,transaction_count,gross_spend,refund_amount,net_spend,uncategorised_spend,month_end_txns,total_monthly_budget,budget_variance,utilization_pct
+2026-01,23,33176.0,600.0,32576.0,970.0,3,37000,-4424.0,88.04
+2026-02,21,31278.0,320.0,30958.0,780.0,2,37000,-6042.0,83.67
+2026-03,20,33256.0,650.0,32606.0,1670.0,2,37000,-4394.0,88.12
+2026-04,22,34667.0,1450.0,33217.0,620.0,2,37000,-3783.0,89.78

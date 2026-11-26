@@ -1,0 +1,15 @@
+source_row,txn_id,issue_type,action_taken,details
+14,TXN0012,DUPLICATE_RECORD,REMOVED_DUPLICATE,Exact duplicate of transaction TXN0012 on 2026-01-20
+37,TXN0034,DUPLICATE_RECORD,REMOVED_DUPLICATE,Exact duplicate of transaction TXN0034 on 2026-02-18
+62,TXN0058,DUPLICATE_RECORD,REMOVED_DUPLICATE,Exact duplicate of transaction TXN0058 on 2026-03-20
+18,TXN0016,UNCATEGORISED_EXPENSE,ASSIGNED_UNCATEGORISED,Raw category '' mapped to Uncategorised (ID 99)
+22,TXN0020,UNCATEGORISED_EXPENSE,ASSIGNED_UNCATEGORISED,Raw category 'Unknown' mapped to Uncategorised (ID 99)
+39,TXN0036,MISSING_MERCHANT,IMPUTED_UNKNOWN_MERCHANT,Blank merchant filled with 'Unknown Merchant' and retained
+39,TXN0036,UNCATEGORISED_EXPENSE,ASSIGNED_UNCATEGORISED,Raw category 'N/A' mapped to Uncategorised (ID 99)
+48,TXN0045,INVALID_DATE,QUARANTINED,Unparseable calendar date '2026-02-30'
+49,TXN0046,MISSING_OR_INVALID_AMOUNT,QUARANTINED,Missing or non-numeric amount ''
+65,TXN0061,UNCATEGORISED_EXPENSE,ASSIGNED_UNCATEGORISED,Raw category 'Misc?' mapped to Uncategorised (ID 99)
+66,TXN0062,UNCATEGORISED_EXPENSE,ASSIGNED_UNCATEGORISED,Raw category '' mapped to Uncategorised (ID 99)
+71,TXN0067,MISSING_OR_INVALID_AMOUNT,QUARANTINED,Missing or non-numeric amount ''
+87,TXN0083,MISSING_MERCHANT,IMPUTED_UNKNOWN_MERCHANT,Blank merchant filled with 'Unknown Merchant' and retained
+87,TXN0083,UNCATEGORISED_EXPENSE,ASSIGNED_UNCATEGORISED,Raw category '' mapped to Uncategorised (ID 99)

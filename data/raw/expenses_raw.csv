@@ -1,0 +1,93 @@
+txn_id,txn_date_raw,merchant,description,category_raw,payment_mode,txn_type_raw,amount_raw
+TXN0001,2026-01-02,Metro Residency PG,January monthly room rent,Rent & Housing,NetBanking,EXPENSE,12000.00
+TXN0002,2026-01-03,BigBasket,Weekly fruits and staples,Groceries,UPI,EXPENSE,1450.00
+TXN0003,2026-01-05,Swiggy,Lunch order biryani,Food & Dining,UPI,EXPENSE,380.00
+TXN0004,2026-01-06,IndianOil Pump,Petrol refill two wheeler,Transport & Fuel,UPI,EXPENSE,650.00
+TXN0005,2026-01-08,BESCOM,Electricity bill Jan,Utilities & Bills,NetBanking,EXPENSE,1120.00
+TXN0006,2026-01-10,Airtel Prepaid,Mobile recharge 84 days,Utilities & Bills,UPI,EXPENSE,799.00
+TXN0007,2026-01-11,DMart,Monthly household groceries,Groceries,Debit Card,EXPENSE,2180.00
+TXN0008,2026-01-13,Zomato,Dinner with friends,Food & Dining,Credit Card,EXPENSE,1150.00
+TXN0009,2026-01-15,Amazon India,Bluetooth headphones and USB cable,Shopping,Credit Card,EXPENSE,3499.00
+TXN0010,2026-01-17,Uber India,Cab to railway station,Transport & Fuel,UPI,EXPENSE,420.00
+TXN0011,2026-01-18,Apollo Pharmacy,Vitamin tablets and thermometer,Healthcare,Debit Card,EXPENSE,640.00
+TXN0012,2026-01-20,BookMyShow,Weekend movie tickets,Entertainment,UPI,EXPENSE,720.00
+TXN0012,2026-01-20,BookMyShow,Weekend movie tickets,Entertainment,UPI,EXPENSE,720.00
+TXN0013,2026-01-21,Amazon India,Refund for damaged USB cable,Shopping,Credit Card,REFUND,-600.00
+TXN0014,2026-01-22,Myntra,Winter hoodie and shoes,Shopping,Credit Card,EXPENSE,2890.00
+TXN0015,2026-01-24,Blinkit,Milk bread and snacks,Groceries,UPI,EXPENSE,690.00
+TXN0016,2026-01-25,Local Cash Vendor,Sundry local stall purchase,,Cash,EXPENSE,450.00
+TXN0017,2026-01-27,Chai Point,Evening snacks and tea,Food & Dining,UPI,EXPENSE,240.00
+TXN0018,2026-01-28,Netflix India,Monthly OTT subscription,Entertainment,Credit Card,EXPENSE,649.00
+TXN0019,2026-01-29,Metro Rail Card,Metro smart card top-up,Transport & Fuel,UPI,EXPENSE,500.00
+TXN0020,2026-01-30,XYZ Corner Shop,Miscellaneous cash payment,Unknown,Cash,EXPENSE,520.00
+TXN0021,31/01/2026,Zepto,Month-end grocery restock,Groceries,UPI,EXPENSE,820.00
+TXN0022,2026-01-31 23:55:00,Swiggy,Late night dinner order on Jan 31,Food & Dining,UPI,EXPENSE,510.00
+TXN0023,2026-01-31,ACT Fibernet,Broadband internet bill,Utilities & Bills,NetBanking,EXPENSE,899.00
+TXN0024,2026-02-01,Metro Residency PG,February monthly room rent,Rent & Housing,NetBanking,EXPENSE,12000.00
+TXN0025,2026-02-02,BigBasket,Fresh vegetables and rice,Groceries,UPI,EXPENSE,1620.00
+TXN0026,2026-02-04,Swiggy,Team lunch pizza,Food & Dining,Credit Card,EXPENSE,1480.00
+TXN0027,2026-02-05,Swiggy,Partial order cancellation refund,Food & Dining,Credit Card,REFUND,320.00
+TXN0028,2026-02-07,IndianOil Pump,Petrol refill,Transport & Fuel,UPI,EXPENSE,700.00
+TXN0029,2026-02-09,BESCOM,Electricity bill Feb,Utilities & Bills,NetBanking,EXPENSE,1050.00
+TXN0030,2026-02-11,Zomato,Weekend dinner buffet,Food & Dining,UPI,EXPENSE,1650.00
+TXN0031,2026-02-12,Flipkart,College backpack and mouse,Shopping,Debit Card,EXPENSE,2450.00
+TXN0032,2026-02-14,Cafe Coffee Day,Coffee and sandwiches,Food & Dining,UPI,EXPENSE,890.00
+TXN0033,2026-02-16,MedPlus,Cold medicine and mask pack,Healthcare,UPI,EXPENSE,480.00
+TXN0034,2026-02-18,DMart,Mid-month groceries,Groceries,Debit Card,EXPENSE,1950.00
+TXN0034,2026-02-18,DMart,Mid-month groceries,Groceries,Debit Card,EXPENSE,1950.00
+TXN0035,2026-02-19,Rapido,Bike taxi commute,Transport & Fuel,UPI,EXPENSE,310.00
+TXN0036,2026-02-20,,Unlabelled wallet transfer,N/A,UPI,EXPENSE,780.00
+TXN0037,2026-02-21,Netflix India,Monthly OTT subscription,Entertainment,Credit Card,EXPENSE,649.00
+TXN0038,2026-02-23,ACT Fibernet,Broadband internet bill,Utilities & Bills,NetBanking,EXPENSE,899.00
+TXN0039,2026-02-24,KFC India,Dinner combo meal,Food & Dining,UPI,EXPENSE,760.00
+TXN0040,2026-02-25,Amazon India,Notebook set and pens,Shopping,UPI,EXPENSE,640.00
+TXN0041,2026-02-26,BookMyShow,IMAX movie tickets,Entertainment,Credit Card,EXPENSE,950.00
+TXN0042,2026-02-27,Corner Kirana,Snacks and oil,Groceries,Cash,EXPENSE,540.00
+TXN0043,2026-02-28 23:59:00,Uber India,Late night cab on Feb 28 boundary,Transport & Fuel,UPI,EXPENSE,580.00
+TXN0044,28/02/2026,Apollo Pharmacy,Monthly dental checkup fee,Healthcare,Debit Card,EXPENSE,900.00
+TXN0045,2026-02-30,Invalid Date Test,Broken bank export date,Shopping,UPI,EXPENSE,500.00
+TXN0046,2026-02-22,Test Missing Amount,Corrupted export missing amount,Groceries,UPI,EXPENSE,
+TXN0047,2026-03-01,Metro Residency PG,March monthly room rent,Rent & Housing,NetBanking,EXPENSE,12000.00
+TXN0048,2026-03-02,BigBasket,March groceries stock-up,Groceries,UPI,EXPENSE,2100.00
+TXN0049,2026-03-04,Swiggy,Breakfast dosa and coffee,Food & Dining,UPI,EXPENSE,290.00
+TXN0050,2026-03-06,IndianOil Pump,Petrol refill,Transport & Fuel,UPI,EXPENSE,750.00
+TXN0051,2026-03-08,BESCOM,Electricity bill March,Utilities & Bills,NetBanking,EXPENSE,1290.00
+TXN0052,2026-03-10,Apollo Hospital,Blood test and consultation,Healthcare,Debit Card,EXPENSE,2350.00
+TXN0053,2026-03-12,BookMyShow,Concert tickets with friends,Entertainment,Credit Card,EXPENSE,2100.00
+TXN0054,2026-03-14,BookMyShow,Cancelled 1 concert ticket refund,Entertainment,Credit Card,REFUND,-650.00
+TXN0055,2026-03-15,DMart,Household supplies and grains,Groceries,Debit Card,EXPENSE,1880.00
+TXN0056,2026-03-17,Zomato,Birthday treat dinner,Food & Dining,Credit Card,EXPENSE,1950.00
+TXN0057,2026-03-19,Netflix India,Monthly OTT subscription,Entertainment,Credit Card,EXPENSE,649.00
+TXN0058,2026-03-20,Flipkart,Wireless keyboard,Shopping,Credit Card,EXPENSE,1799.00
+TXN0058,2026-03-20,Flipkart,Wireless keyboard,Shopping,Credit Card,EXPENSE,1799.00
+TXN0059,2026-03-22,ACT Fibernet,Broadband internet bill,Utilities & Bills,NetBanking,EXPENSE,899.00
+TXN0060,2026-03-24,Metro Rail Card,Metro recharge,Transport & Fuel,UPI,EXPENSE,600.00
+TXN0061,2026-03-25,Local Hardware,Misc uncategorised repair item,Misc?,Cash,EXPENSE,950.00
+TXN0062,2026-03-26,Unknown Merchant,Cash spend no category,,Cash,EXPENSE,720.00
+TXN0063,2026-03-28,Dominos,Evening pizza order,Food & Dining,UPI,EXPENSE,680.00
+TXN0064,2026-03-29,Spotify India,Annual music pass,Entertainment,UPI,EXPENSE,499.00
+TXN0065,31-03-2026,Zepto,Month-end grocery delivery March 31,Groceries,UPI,EXPENSE,910.00
+TXN0066,2026-03-31,Uber India,Airport drop cab March 31,Transport & Fuel,Credit Card,EXPENSE,840.00
+TXN0067,2026-03-31,Missing Amount Row2,Blank amount test case,Utilities & Bills,NetBanking,EXPENSE,
+TXN0068,2026-04-01,Metro Residency PG,April monthly room rent,Rent & Housing,NetBanking,EXPENSE,12000.00
+TXN0069,2026-04-02,BigBasket,April groceries,Groceries,UPI,EXPENSE,1980.00
+TXN0070,2026-04-04,Swiggy,Lunch meal bowl,Food & Dining,UPI,EXPENSE,410.00
+TXN0071,2026-04-05,IndianOil Pump,Petrol refill,Transport & Fuel,UPI,EXPENSE,800.00
+TXN0072,2026-04-07,BESCOM,Electricity bill April,Utilities & Bills,NetBanking,EXPENSE,1420.00
+TXN0073,2026-04-09,Myntra,Summer shirts and sneakers,Shopping,Credit Card,EXPENSE,4150.00
+TXN0074,2026-04-11,Amazon India,Desk lamp and power bank,Shopping,Credit Card,EXPENSE,2290.00
+TXN0075,2026-04-13,Myntra,Refund for returned sneaker size,Shopping,Credit Card,REFUND,-1200.00
+TXN0076,2026-04-15,Uber India,Outstation cab split share,Transport & Fuel,UPI,EXPENSE,1350.00
+TXN0077,2026-04-17,Zomato,Dinner with college team,Food & Dining,UPI,EXPENSE,1380.00
+TXN0078,2026-04-19,DMart,Monthly groceries and snacks,Groceries,Debit Card,EXPENSE,2340.00
+TXN0079,2026-04-20,Apollo Pharmacy,Eye drops and first aid,Healthcare,UPI,EXPENSE,560.00
+TXN0080,2026-04-22,ACT Fibernet,Broadband internet bill,Utilities & Bills,NetBanking,EXPENSE,899.00
+TXN0081,2026-04-23,Netflix India,Monthly OTT subscription,Entertainment,Credit Card,EXPENSE,649.00
+TXN0082,2026-04-24,Metro Rail Card,Metro top-up,Transport & Fuel,UPI,EXPENSE,650.00
+TXN0083,2026-04-25,,Unlabelled UPI transfer,,UPI,EXPENSE,620.00
+TXN0084,2026-04-27,Chai Point,Snacks and coffee,Food & Dining,UPI,EXPENSE,360.00
+TXN0085,2026-04-28,BookMyShow,Weekend movie tickets,Entertainment,UPI,EXPENSE,780.00
+TXN0086,2026-04-29,Blinkit,Fresh milk and fruits,Groceries,UPI,EXPENSE,740.00
+TXN0089,2026-04-26,Zomato,Order delay cashback refund,Food & Dining,UPI,,-250.00
+TXN0087,2026-04-30 23:58:00,Swiggy,Month-end midnight snack April 30,Food & Dining,UPI,EXPENSE,490.00
+TXN0088,30/04/2026,Airtel Prepaid,Mobile recharge April 30 boundary,Utilities & Bills,UPI,EXPENSE,799.00

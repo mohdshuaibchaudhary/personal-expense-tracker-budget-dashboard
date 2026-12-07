@@ -1,6 +1,6 @@
 # Power BI Desktop Build Guide (Beginner-Friendly)
 
-> **Status Note:** Power BI Desktop (`PBIDesktop.exe`) is **not installed** in the current environment, so a genuine `.pbix` binary file could not be generated automatically. Do **not** rename or fake a `.pbix` file. Follow the exact steps below on your Windows PC after installing Power BI Desktop to create `powerbi/Personal_Expense_Tracker_Dashboard.pbix`.
+> **Status Note:** The genuine Power BI dashboard file `powerbi/Personal_Expense_Tracker_Dashboard.pbix` has been built in Power BI Desktop (`2.160.1151.0` x64) with the Star Schema data model, DAX measures, `pieChart`, `lineChart`, `2` `slicer`s, and `pivotTable` drill-down matrix. Keep this guide for reference or rebuilding from scratch.
 
 ---
 

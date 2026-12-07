@@ -13,9 +13,9 @@ An end-to-end financial analytics pipeline using **Python**, **Oracle SQL / PL/S
 | Criterion | Implementation | Status |
 |---|---|---|
 | Monthly totals match source data | Automated reconciliation in `src/clean_and_analyze.py` (`0.00` variance across all 4 months) & `pytest` | Verified |
-| Budget breaches flagged via PL/SQL | `PRC_CHECK_MONTHLY_BUDGETS` + `FN_GET_BUDGET_STATUS` logging into `BUDGET_BREACH_LOG` (`8` breaches) | Script Ready (Run in Oracle Live SQL / XE) |
-| Category pie chart in Power BI | `Net Spend by Category` Pie Chart + DAX measures in `powerbi/dax_measures.dax` | Guide & DAX Ready (`.pbix` pending Power BI Desktop) |
-| Monthly spending trend line | `Monthly Net Spend vs Budget Trend` Line Chart + generated verification plot | Plot Verified; `.pbix` pending Power BI Desktop |
+| Budget breaches flagged via PL/SQL | `PRC_CHECK_MONTHLY_BUDGETS` + `FN_GET_BUDGET_STATUS` logging into `BUDGET_BREACH_LOG` (`8` breaches) | Verified (Oracle Live SQL) |
+| Category pie chart in Power BI | `pieChart` visual + DAX measures in `powerbi/Personal_Expense_Tracker_Dashboard.pbix` | Verified |
+| Monthly spending trend line | `lineChart` visual + generated verification plot in `Personal_Expense_Tracker_Dashboard.pbix` | Verified |
 | Handle uncategorised expenses | Mapped to `Uncategorised` (`category_id = 99`, `is_uncategorised = 1`) and tracked in KPIs & views | Verified |
 | Handle refund entries correctly | Standardized as negative `amount` (`is_refund = 1`), reducing `Net Spend` everywhere | Verified |
 | Handle month-end boundary dates | Mixed formats & `23:55`/`23:59` timestamps on `Jan 31`, `Feb 28`, `Mar 31`, `Apr 30` verified | Verified |
@@ -51,6 +51,7 @@ personal-expense-tracker-budget-dashboard/
 │   └── personal_expense_analysis.ipynb
 ├── powerbi/
 │   ├── dax_measures.dax                  # Copy-paste DAX measures
+│   ├── Personal_Expense_Tracker_Dashboard.pbix  # Genuine Power BI Desktop file
 │   └── POWERBI_BUILD_GUIDE.md            # Step-by-step .pbix build guide
 ├── reports/
 │   ├── figures/                          # Matplotlib verification charts

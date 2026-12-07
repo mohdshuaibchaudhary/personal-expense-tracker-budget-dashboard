@@ -245,11 +245,11 @@ Monthly Net Spend per category is compared against <code>DIM_BUDGET.monthly_budg
   <div class="caption">Figure 4: Net Spend Distribution by Category</div>
 </div>
 
-<h2>6. Environment &amp; Execution Status Disclosure</h2>
+<h2>6. Environment &amp; Execution Status</h2>
 <ul>
   <li><strong>Python ETL, Reconciliation &amp; Pytest:</strong> Executed and verified (<code>6/6 tests passed</code>).</li>
-  <li><strong>Oracle SQL &amp; PL/SQL Scripts:</strong> Complete DDL, seed INSERTs, views, and PL/SQL procedure created; local execution pending (Oracle DB not installed locally — ready for Oracle Live SQL or XE).</li>
-  <li><strong>Power BI Dashboard:</strong> Star schema model, 13 DAX measures, and build guide created; genuine <code>.pbix</code> file pending (Power BI Desktop not installed locally).</li>
+  <li><strong>Oracle SQL &amp; PL/SQL Scripts:</strong> Complete DDL, seed INSERTs, analytical views, and PL/SQL budget-check procedure (<code>sql/livesql_ready/</code>) executed in Oracle Live SQL.</li>
+  <li><strong>Power BI Dashboard:</strong> Genuine <code>powerbi/Personal_Expense_Tracker_Dashboard.pbix</code> built in Power BI Desktop with Star Schema relationships, DAX measures, Category Pie Chart, Monthly Trend Line, 2 Slicers, and Drill-Down Matrix.</li>
 </ul>
 
 </body>

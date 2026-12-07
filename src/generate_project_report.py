@@ -172,7 +172,7 @@ def build_html_report(project_root: Path) -> Path:
   <h1>Personal Expense Tracker and Budget Dashboard</h1>
   <div class="meta"><strong>Domain:</strong> Banking and Finance &nbsp;|&nbsp; <strong>Program:</strong> HCL Data Analytics Project (B.Tech CSE 2nd Year)</div>
   <div class="meta"><strong>Tech Stack:</strong> Python (pandas, matplotlib, pytest) &bull; Oracle SQL &amp; PL/SQL &bull; Power BI (DAX &amp; Star Schema)</div>
-  <div class="meta"><strong>GitHub Repository Name:</strong> personal-expense-tracker-budget-dashboard</div>
+  <div class="meta"><strong>GitHub Repository:</strong> <a href="https://github.com/mohdshuaibchaudhary/personal-expense-tracker-budget-dashboard">https://github.com/mohdshuaibchaudhary/personal-expense-tracker-budget-dashboard</a></div>
 </div>
 
 <div class="note">

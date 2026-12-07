@@ -1,6 +1,7 @@
 # Personal Expense Tracker and Budget Dashboard
 
-**Domain:** Banking and Finance | **Track:** HCL Data Analytics Project (B.Tech CSE 2nd Year)
+**Domain:** Banking and Finance | **Track:** HCL Data Analytics Project (B.Tech CSE 2nd Year)  
+**GitHub Repository:** https://github.com/mohdshuaibchaudhary/personal-expense-tracker-budget-dashboard
 
 An end-to-end financial analytics pipeline using **Python**, **Oracle SQL / PL/SQL**, and **Power BI** to clean raw expense exports, handle refunds and month-end boundary dates, reconcile monthly totals, flag budget breaches via PL/SQL, and visualize spending trends.
 
